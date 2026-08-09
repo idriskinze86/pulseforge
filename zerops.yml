@@ -10,5 +10,5 @@ zerops:
     run:
       base: nodejs@24
       prepare:
-        - npm ci --omit=dev
+        - npm ci 
       start: npm start
