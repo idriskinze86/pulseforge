@@ -2,13 +2,14 @@ zerops:
   - setup: app
     build:
       base: nodejs@24
-      build:
+      buildCommands:
         - npm ci
         - npm run build
-      deploy:
-        - ./
+      deployFiles: ./
+      cache: node_modules
     run:
       base: nodejs@24
-      prepare:
-        - npm ci
+      ports:
+        - port: 3000
+          httpSupport: true
       start: npm start
