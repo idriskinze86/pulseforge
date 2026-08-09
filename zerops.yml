@@ -6,9 +6,11 @@ zerops:
         - npm ci
         - npm run build
       deploy:
-        - ./
+        - .next
+        - public
+        - package.json
+        - package-lock.json
+        - node_modules
     run:
       base: nodejs@24
-      prepare:
-        - npm ci 
       start: npm start
