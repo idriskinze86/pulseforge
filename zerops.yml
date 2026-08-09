@@ -13,4 +13,4 @@ zerops:
         - node_modules
     run:
       base: nodejs@24
-      start: npm start
+      start: npm ci && npm start
