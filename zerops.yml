@@ -5,6 +5,8 @@ zerops:
       build:
         - npm ci
         - npm run build
+      deploy:
+        - ./
     run:
       base: nodejs@24
       start: npm start
