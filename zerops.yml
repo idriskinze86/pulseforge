@@ -10,7 +10,8 @@ zerops:
         - public
         - package.json
         - package-lock.json
-        - node_modules
     run:
       base: nodejs@24
-      start: npm ci && npm start
+      prepare:
+        - npm ci
+      start: npm start
