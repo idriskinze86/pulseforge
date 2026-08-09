@@ -1,0 +1,15 @@
+zerops:
+  - setup: nodejs@24
+    build:
+      base: nodejs@24
+      build:
+        - npm ci
+        - npm run build
+      deploy:
+        - .next
+        - public
+        - package.json
+        - package-lock.json
+    run:
+      base: nodejs@24
+      start: npm start
