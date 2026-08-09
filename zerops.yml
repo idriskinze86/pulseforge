@@ -1,5 +1,5 @@
 zerops:
-  - setup: nodejs@24
+  - setup: app
     build:
       base: nodejs@24
       build:
